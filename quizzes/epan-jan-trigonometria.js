@@ -92,7 +92,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
        "id": "G7",
        "label": "7",
        "type": "choice",
-       "stem": "Οι λύσεις της εξίσωσης \\(\\sigma\\upsilon\\nu x=\\sigma\\upsilon\\nu θ\\) είναι \\((\\kappa\\in\\mathbb{Z})\\)",
+       "stem": "Οι λύσεις της εξίσωσης \\(\\sigma\\upsilon\\nu x=\\sigma\\upsilon\\nu \\theta \\) είναι \\((\\kappa\\in\\mathbb{Z})\\)",
        "options": [
         "\\(x=2\\kappa\\pi+\\theta\\) ή \\(x=2\\kappa\\pi+\\pi-\\theta\\)",
         "\\(x=\\kappa\\pi+\\theta\\)",
