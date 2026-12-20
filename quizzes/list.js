@@ -12,13 +12,13 @@ window.QUIZ_SET = {
   {
    "id": "epan-jan-synartiseis",
    "title": "Επαναληπτικό quiz 2 — Ιδιότητες συναρτήσεων",
-   "n": 26,
+   "n": 30,
    "opens": "2027-01-05T00:00:00+02:00"
   },
   {
    "id": "epan-jan-trigonometria",
    "title": "Επαναληπτικό quiz 3 — Τριγωνομετρία",
-   "n": 27,
+   "n": 35,
    "opens": "2027-01-06T00:00:00+02:00"
   }
  ]

@@ -123,6 +123,18 @@ window.QUIZZES["epan-jan-trigonometria"] = {
         "\\(0\\)",
         "\\(3\\)"
        ]
+      },
+      {
+       "id": "G30",
+       "label": "10",
+       "type": "choice",
+       "stem": "Έστω \\(M(x,y)\\) ένα σημείο, διαφορετικό από το \\(O\\), της τελικής πλευράς μιας γωνίας \\(ω\\) και \\(\\rho=(OM)\\). Η ισότητα \\(\\eta\\mu ^2ω+\\sigma\\upsilon\\nu ^2ω=1\\) αποδεικνύεται από",
+       "options": [
+        "\\(\\eta\\mu ω=\\dfrac{x}{\\rho}\\), \\(\\sigma\\upsilon\\nu ω=\\dfrac{y}{\\rho}\\) και \\(x+y=\\rho\\)",
+        "\\(\\eta\\mu ω+\\sigma\\upsilon\\nu ω=1\\) και \\(\\varepsilon\\varphi ω\\cdot\\sigma\\varphi ω=1\\)",
+        "\\(\\eta\\mu ω=\\dfrac{y}{\\rho}\\), \\(\\sigma\\upsilon\\nu ω=\\dfrac{x}{\\rho}\\) και \\(x^2+y^2=\\rho^2\\)",
+        "\\(\\eta\\mu ω=\\dfrac{y}{x}\\), \\(\\sigma\\upsilon\\nu ω=\\dfrac{x}{y}\\) και \\(x^2+y^2=1\\)"
+       ]
       }
      ]
     }
@@ -138,49 +150,61 @@ window.QUIZZES["epan-jan-trigonometria"] = {
      "items": [
       {
        "id": "G10",
-       "label": "10",
+       "label": "11",
        "type": "tf",
        "stem": "Για κάθε \\(x\\) με \\(\\eta\\mu x\\cdot\\sigma\\upsilon\\nu x\\neq0\\) ισχύει \\(\\varepsilon\\varphi x\\cdot\\sigma\\varphi x=1\\)."
       },
       {
        "id": "G11",
-       "label": "11",
+       "label": "12",
        "type": "tf",
        "stem": "Για κάθε \\(x\\in\\mathbb{R}\\) με \\(\\sigma\\upsilon\\nu x\\neq0\\) ισχύει \\(\\varepsilon\\varphi (\\pi+x)=-\\varepsilon\\varphi x\\)."
       },
       {
        "id": "G12",
-       "label": "12",
+       "label": "13",
        "type": "tf",
        "stem": "Για κάθε \\(x\\in\\mathbb{R}\\) ισχύει \\(\\sigma\\upsilon\\nu (-x)=\\sigma\\upsilon\\nu x\\)."
       },
       {
        "id": "G13",
-       "label": "13",
+       "label": "14",
        "type": "tf",
        "stem": "Για κάθε \\(x\\in\\mathbb{R}\\) ισχύει \\(\\eta\\mu \\left(\\dfrac{\\pi}{2}-x\\right)=\\sigma\\upsilon\\nu x\\)."
       },
       {
+       "id": "G28",
+       "label": "15",
+       "type": "tf",
+       "stem": "Για κάθε \\(x\\in\\mathbb{R}\\) ισχύει \\(-1\\leq \\eta\\mu x\\leq1\\)."
+      },
+      {
        "id": "G14",
-       "label": "14",
+       "label": "16",
        "type": "tf",
        "stem": "Η γωνία του \\(1\\) rad είναι μεγαλύτερη από \\(60^\\circ\\)."
       },
       {
        "id": "G15",
-       "label": "15",
+       "label": "17",
        "type": "tf",
        "stem": "Αν \\(\\sigma\\upsilon\\nu x=0\\), τότε \\(x=\\kappa\\pi\\), \\(\\kappa\\in\\mathbb{Z}\\)."
       },
       {
+       "id": "G29",
+       "label": "18",
+       "type": "tf",
+       "stem": "Η εξίσωση \\(2\\eta\\mu x=3\\) έχει λύσεις."
+      },
+      {
        "id": "G16",
-       "label": "16",
+       "label": "19",
        "type": "tf",
        "stem": "Για κάθε \\(x\\) με \\(\\sigma\\upsilon\\nu x\\neq0\\) ισχύει \\(\\varepsilon\\varphi x=\\dfrac{\\eta\\mu x}{\\sigma\\upsilon\\nu x}\\)."
       },
       {
        "id": "G17",
-       "label": "17",
+       "label": "20",
        "type": "tf",
        "stem": "Αν \\(\\dfrac{\\pi}{2}<x<\\pi\\), τότε \\(\\varepsilon\\varphi x<0\\)."
       }
@@ -200,7 +224,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
      "items": [
       {
        "id": "G18",
-       "label": "18",
+       "label": "21",
        "type": "choice",
        "stem": "Αν \\(\\sigma\\upsilon\\nu x=-\\dfrac{5}{13}\\) και \\(\\pi<x<\\dfrac{3\\pi}{2}\\), τότε",
        "options": [
@@ -212,9 +236,9 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G19",
-       "label": "19",
+       "label": "22",
        "type": "choice",
-       "stem": "Για τη γωνία \\(x\\) της ερώτησης 18 ισχύει",
+       "stem": "Για τη γωνία \\(x\\) της ερώτησης 21 ισχύει",
        "options": [
         "\\(\\varepsilon\\varphi x=\\dfrac{12}{5}\\)",
         "\\(\\varepsilon\\varphi x=-\\dfrac{12}{5}\\)",
@@ -224,7 +248,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G20",
-       "label": "20",
+       "label": "23",
        "type": "choice",
        "stem": "Για κάθε \\(x\\in\\mathbb{R}\\) η παράσταση \\(A=\\eta\\mu (\\pi-x)\\cdot\\sigma\\upsilon\\nu \\left(\\dfrac{\\pi}{2}-x\\right)-\\sigma\\upsilon\\nu (\\pi+x)\\cdot\\sigma\\upsilon\\nu (-x)\\) ισούται με",
        "options": [
@@ -236,7 +260,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G21",
-       "label": "21",
+       "label": "24",
        "type": "choice",
        "stem": "Οι λύσεις της εξίσωσης \\(2\\eta\\mu x=\\sqrt3\\) στο διάστημα \\([0,2\\pi)\\) είναι",
        "options": [
@@ -248,7 +272,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G22",
-       "label": "22",
+       "label": "25",
        "type": "choice",
        "stem": "Πόσες λύσεις έχει η εξίσωση \\(\\sigma\\upsilon\\nu x=\\dfrac13\\) στο διάστημα \\([0,2\\pi)\\); Στο σχήμα φαίνεται ο τριγωνομετρικός κύκλος.",
        "options": [
@@ -261,7 +285,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G23",
-       "label": "23",
+       "label": "26",
        "type": "choice",
        "stem": "Οι λύσεις της εξίσωσης \\(\\eta\\mu 2x=\\eta\\mu \\dfrac{\\pi}{3}\\) είναι \\((\\kappa\\in\\mathbb{Z})\\)",
        "options": [
@@ -269,6 +293,80 @@ window.QUIZZES["epan-jan-trigonometria"] = {
         "\\(x=2\\kappa\\pi+\\dfrac{\\pi}{6}\\) ή \\(x=2\\kappa\\pi+\\dfrac{\\pi}{3}\\)",
         "\\(x=\\kappa\\pi\\pm\\dfrac{\\pi}{6}\\)",
         "\\(x=\\kappa\\pi+\\dfrac{\\pi}{6}\\) ή \\(x=\\kappa\\pi+\\dfrac{5\\pi}{6}\\)"
+       ]
+      },
+      {
+       "id": "G31",
+       "label": "27",
+       "type": "choice",
+       "stem": "Οι λύσεις της εξίσωσης \\(2\\sigma\\upsilon\\nu x=\\sqrt3\\) στο διάστημα \\([0,2\\pi)\\) είναι",
+       "options": [
+        "\\(\\dfrac{\\pi}{6}\\) και \\(\\dfrac{5\\pi}{6}\\)",
+        "\\(\\dfrac{\\pi}{3}\\) και \\(\\dfrac{5\\pi}{3}\\)",
+        "μόνο η \\(\\dfrac{\\pi}{6}\\)",
+        "\\(\\dfrac{\\pi}{6}\\) και \\(\\dfrac{11\\pi}{6}\\)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Θέμα Δ — Εξίσωση 2ου βαθμού",
+   "intro": [],
+   "groups": [
+    {
+     "title": "",
+     "intro": [
+      "Δίνεται η εξίσωση \\(2\\sigma\\upsilon\\nu ^2x+\\sigma\\upsilon\\nu x-1=0\\)."
+     ],
+     "items": [
+      {
+       "id": "G32",
+       "label": "28",
+       "type": "choice",
+       "stem": "Αν θέσουμε \\(\\sigma\\upsilon\\nu x=t\\), η εξίσωση γράφεται",
+       "options": [
+        "\\(2t^2+t-1=0\\), με \\(t>0\\)",
+        "\\(2t^2+t-1=0\\), με \\(-1\\leq t\\leq1\\)",
+        "\\(2t^2-t-1=0\\), με \\(-1\\leq t\\leq1\\)",
+        "\\(3t-1=0\\), με \\(-1\\leq t\\leq1\\)"
+       ]
+      },
+      {
+       "id": "G33",
+       "label": "29",
+       "type": "choice",
+       "stem": "Οι ρίζες της εξίσωσης ως προς \\(t\\) είναι",
+       "options": [
+        "\\(t=-\\dfrac12\\) ή \\(t=1\\)",
+        "\\(t=\\dfrac12\\) ή \\(t=1\\)",
+        "\\(t=\\dfrac12\\) ή \\(t=-1\\)",
+        "\\(t=2\\) ή \\(t=-1\\)"
+       ]
+      },
+      {
+       "id": "G34",
+       "label": "30",
+       "type": "choice",
+       "stem": "Οι λύσεις της εξίσωσης είναι \\((\\kappa\\in\\mathbb{Z})\\)",
+       "options": [
+        "\\(x=2\\kappa\\pi\\pm\\dfrac{\\pi}{3}\\) ή \\(x=2\\kappa\\pi+\\pi\\)",
+        "μόνο \\(x=2\\kappa\\pi\\pm\\dfrac{\\pi}{3}\\)",
+        "\\(x=2\\kappa\\pi\\pm\\dfrac{\\pi}{6}\\) ή \\(x=2\\kappa\\pi+\\pi\\)",
+        "\\(x=\\kappa\\pi+\\dfrac{\\pi}{3}\\) ή \\(x=2\\kappa\\pi\\)"
+       ]
+      },
+      {
+       "id": "G35",
+       "label": "31",
+       "type": "choice",
+       "stem": "Πόσες λύσεις έχει η εξίσωση στο διάστημα \\([0,2\\pi)\\);",
+       "options": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(1\\)"
        ]
       }
      ]
@@ -287,7 +385,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
      "items": [
       {
        "id": "G24",
-       "label": "24",
+       "label": "32",
        "type": "choice",
        "stem": "Η \\(\\sigma\\varphi x\\) είναι ίση με",
        "options": [
@@ -299,7 +397,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G25",
-       "label": "25",
+       "label": "33",
        "type": "choice",
        "stem": "Το \\(\\sigma\\upsilon\\nu x\\) είναι ίσο με",
        "options": [
@@ -311,7 +409,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G26",
-       "label": "26",
+       "label": "34",
        "type": "choice",
        "stem": "Το \\(\\eta\\mu x\\) είναι ίσο με",
        "options": [
@@ -323,7 +421,7 @@ window.QUIZZES["epan-jan-trigonometria"] = {
       },
       {
        "id": "G27",
-       "label": "27",
+       "label": "35",
        "type": "choice",
        "stem": "Η τιμή της παράστασης \\(B=\\dfrac{\\eta\\mu (\\pi+x)+\\sigma\\upsilon\\nu (-x)}{\\sigma\\upsilon\\nu \\left(\\dfrac{3\\pi}{2}-x\\right)}\\) είναι",
        "options": [
